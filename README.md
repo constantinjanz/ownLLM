@@ -63,7 +63,15 @@ python bigram.py      # Stage 1: trains, then prints a sample
 python gpt_char.py    # Stage 2: trains a char-level transformer, then samples
 ```
 
-### Option B — the full rap-lyrics model
+### Option B — skip training, download the trained model
+
+A pre-trained checkpoint is attached to the
+[latest release](https://github.com/constantinjanz/ownLLM/releases/latest).
+Download `model.pt` and `tokenizer.json` into this folder, then jump straight to
+[generating lyrics](#generating-lyrics-from-a-trained-model) — no dataset or
+training required.
+
+### Option C — the full rap-lyrics model, trained yourself
 
 1. **Get a lyrics dataset** with `artist` + `genre` columns — e.g. the Kaggle
    "Genius Song Lyrics" CSV (`song_lyrics.csv`). Place it in this folder.
