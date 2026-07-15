@@ -1,0 +1,20 @@
+# --- Datasets (large and/or copyrighted — never commit) ---
+song_lyrics.csv        # ~9 GB source dataset; download it yourself (see README)
+input.txt              # derived corpus of copyrighted lyrics; regenerate with make_corpus.py
+lyrics_history.txt     # log of generated samples
+
+# --- Trained artifacts (large, regenerable by training) ---
+*.pt                   # model checkpoints (model.pt, model_char.pt, model_prev.pt)
+tokenizer.json         # regenerate with train_tokenizer.py
+
+# --- Logs ---
+*.log
+
+# --- Python / tooling ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.claude/
+.DS_Store

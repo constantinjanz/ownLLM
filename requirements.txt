@@ -1,0 +1,9 @@
+# Core: everything the from-scratch models need
+torch>=2.0          # tensors, autograd, nn primitives (the whole model is built on these)
+tokenizers>=0.15    # Hugging Face byte-level BPE (train_tokenizer.py, gpt.py, rap.py)
+
+# Corpus building (make_corpus.py)
+pandas>=2.0         # reads the big lyrics CSV and filters it down to input.txt
+
+# Local web UI (rap_app.py) — optional, only needed for the browser app
+gradio>=4.0
